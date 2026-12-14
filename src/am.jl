@@ -35,6 +35,7 @@ function AdaptiveMetropolis(x0::T,
 
   d = length(x0)
   m = similar(x0)
+  m .= x0
   dx = similar(x0)
   AdaptiveMetropolis{d,FT,Vector{FT},typeof(step),typeof(S_init)}(
     m, S_init, scale, dx, step)
